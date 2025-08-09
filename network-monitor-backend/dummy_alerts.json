@@ -1,0 +1,1189 @@
+[
+  {
+    "alert_id": "alert_2adc717f",
+    "timestamp": "2025-08-08T19:20:12.142138Z",
+    "title": "Privilege Escalation",
+    "description": "privilege escalation from external source",
+    "severity": "medium",
+    "category": "data_loss",
+    "source": {
+      "ip": "203.0.113.200",
+      "country": "Holy See (Vatican City State)",
+      "asn": "AS40394"
+    },
+    "target": {
+      "ip": "192.168.1.30",
+      "hostname": "web-server-06",
+      "service": "SSH"
+    },
+    "rule_triggered": "privilege_escalation",
+    "evidence": {
+      "event_count": 31,
+      "time_window": "41 minutes",
+      "usernames_attempted": [
+        "knappjustin",
+        "fhernandez",
+        "xgreen"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "open",
+    "assigned_to": null,
+    "created_at": "2025-08-08T19:20:12.142138Z",
+    "updated_at": "2025-08-08T19:20:12.142138Z"
+  },
+  {
+    "alert_id": "alert_d559cec8",
+    "timestamp": "2025-08-08T15:25:12.313166Z",
+    "title": "Brute Force Attack Detected",
+    "description": "brute force attack detected from external source",
+    "severity": "critical",
+    "category": "authentication",
+    "source": {
+      "ip": "192.0.2.150",
+      "country": "Croatia",
+      "asn": "AS32633"
+    },
+    "target": {
+      "ip": "192.168.1.30",
+      "hostname": "mail-server-10",
+      "service": "HTTPS"
+    },
+    "rule_triggered": "brute_force_attack_detected",
+    "evidence": {
+      "event_count": 8,
+      "time_window": "45 minutes",
+      "usernames_attempted": [
+        "robertsdeborah",
+        "ernest79",
+        "sandra84",
+        "sarahkennedy",
+        "stuartandrew",
+        "shenry",
+        "mollymaxwell",
+        "nicholas86"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "resolved",
+    "assigned_to": null,
+    "created_at": "2025-08-08T15:25:12.313166Z",
+    "updated_at": "2025-08-08T15:25:12.313166Z"
+  },
+  {
+    "alert_id": "alert_d50af388",
+    "timestamp": "2025-08-08T12:03:13.363987Z",
+    "title": "Brute Force Attack Detected",
+    "description": "brute force attack detected from external source",
+    "severity": "medium",
+    "category": "malware",
+    "source": {
+      "ip": "192.0.2.150",
+      "country": "Thailand",
+      "asn": "AS11166"
+    },
+    "target": {
+      "ip": "192.168.1.10",
+      "hostname": "db-server-03",
+      "service": "HTTP"
+    },
+    "rule_triggered": "brute_force_attack_detected",
+    "evidence": {
+      "event_count": 37,
+      "time_window": "40 minutes",
+      "usernames_attempted": [
+        "adam68",
+        "james44",
+        "andrea63",
+        "igibson"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "resolved",
+    "assigned_to": null,
+    "created_at": "2025-08-08T12:03:13.363987Z",
+    "updated_at": "2025-08-08T12:03:13.363987Z"
+  },
+  {
+    "alert_id": "alert_ed2e2c81",
+    "timestamp": "2025-08-08T13:51:55.885608Z",
+    "title": "Suspicious Login Pattern",
+    "description": "suspicious login pattern from external source",
+    "severity": "medium",
+    "category": "data_loss",
+    "source": {
+      "ip": "198.51.100.50",
+      "country": "Papua New Guinea",
+      "asn": "AS46780"
+    },
+    "target": {
+      "ip": "172.16.0.20",
+      "hostname": "mail-server-04",
+      "service": "SMTP"
+    },
+    "rule_triggered": "suspicious_login_pattern",
+    "evidence": {
+      "event_count": 25,
+      "time_window": "48 minutes",
+      "usernames_attempted": [
+        "blackamy",
+        "zbarnes",
+        "gjacobs"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "open",
+    "assigned_to": null,
+    "created_at": "2025-08-08T13:51:55.885608Z",
+    "updated_at": "2025-08-08T13:51:55.885608Z"
+  },
+  {
+    "alert_id": "alert_ce22a999",
+    "timestamp": "2025-08-08T16:15:25.780702Z",
+    "title": "Port Scan Activity",
+    "description": "port scan activity from external source",
+    "severity": "high",
+    "category": "malware",
+    "source": {
+      "ip": "192.0.2.150",
+      "country": "Moldova",
+      "asn": "AS52691"
+    },
+    "target": {
+      "ip": "192.168.1.30",
+      "hostname": "db-server-04",
+      "service": "HTTP"
+    },
+    "rule_triggered": "port_scan_activity",
+    "evidence": {
+      "event_count": 13,
+      "time_window": "38 minutes",
+      "usernames_attempted": [
+        "loganoliver",
+        "stevepark",
+        "kevinallen",
+        "qgeorge",
+        "jasonwhite",
+        "cody28",
+        "daniel37",
+        "kellysharp"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "investigating",
+    "assigned_to": null,
+    "created_at": "2025-08-08T16:15:25.780702Z",
+    "updated_at": "2025-08-08T16:15:25.780702Z"
+  },
+  {
+    "alert_id": "alert_5486d647",
+    "timestamp": "2025-08-09T01:26:33.398869Z",
+    "title": "Data Exfiltration Attempt",
+    "description": "data exfiltration attempt from external source",
+    "severity": "medium",
+    "category": "network",
+    "source": {
+      "ip": "192.0.2.150",
+      "country": "Burundi",
+      "asn": "AS55215"
+    },
+    "target": {
+      "ip": "192.168.1.10",
+      "hostname": "web-server-02",
+      "service": "HTTP"
+    },
+    "rule_triggered": "data_exfiltration_attempt",
+    "evidence": {
+      "event_count": 50,
+      "time_window": "44 minutes",
+      "usernames_attempted": [
+        "shelleyedwards",
+        "torreserin",
+        "jpaul",
+        "webbjessica",
+        "joan56",
+        "joneshenry",
+        "ipatel",
+        "mosslisa"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "resolved",
+    "assigned_to": null,
+    "created_at": "2025-08-09T01:26:33.398869Z",
+    "updated_at": "2025-08-09T01:26:33.398869Z"
+  },
+  {
+    "alert_id": "alert_46f0d4ce",
+    "timestamp": "2025-08-09T03:11:32.701349Z",
+    "title": "Port Scan Activity",
+    "description": "port scan activity from external source",
+    "severity": "medium",
+    "category": "malware",
+    "source": {
+      "ip": "198.51.100.123",
+      "country": "United States Minor Outlying Islands",
+      "asn": "AS95610"
+    },
+    "target": {
+      "ip": "172.16.0.20",
+      "hostname": "web-server-02",
+      "service": "HTTPS"
+    },
+    "rule_triggered": "port_scan_activity",
+    "evidence": {
+      "event_count": 41,
+      "time_window": "7 minutes",
+      "usernames_attempted": [
+        "murphymichael",
+        "todd16",
+        "ibarrajennifer",
+        "fowlervalerie",
+        "pjohnson",
+        "longanthony"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "resolved",
+    "assigned_to": null,
+    "created_at": "2025-08-09T03:11:32.701349Z",
+    "updated_at": "2025-08-09T03:11:32.701349Z"
+  },
+  {
+    "alert_id": "alert_c97abf77",
+    "timestamp": "2025-08-08T11:09:16.592406Z",
+    "title": "Data Exfiltration Attempt",
+    "description": "data exfiltration attempt from external source",
+    "severity": "medium",
+    "category": "network",
+    "source": {
+      "ip": "198.51.100.123",
+      "country": "Kenya",
+      "asn": "AS24226"
+    },
+    "target": {
+      "ip": "10.0.0.50",
+      "hostname": "mail-server-09",
+      "service": "HTTP"
+    },
+    "rule_triggered": "data_exfiltration_attempt",
+    "evidence": {
+      "event_count": 38,
+      "time_window": "53 minutes",
+      "usernames_attempted": [
+        "mfaulkner",
+        "xhardy",
+        "opitts",
+        "westjacqueline"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "open",
+    "assigned_to": null,
+    "created_at": "2025-08-08T11:09:16.592406Z",
+    "updated_at": "2025-08-08T11:09:16.592406Z"
+  },
+  {
+    "alert_id": "alert_f461d410",
+    "timestamp": "2025-08-08T17:28:31.454565Z",
+    "title": "Malware Communication",
+    "description": "malware communication from external source",
+    "severity": "critical",
+    "category": "data_loss",
+    "source": {
+      "ip": "192.0.2.150",
+      "country": "United States Virgin Islands",
+      "asn": "AS63210"
+    },
+    "target": {
+      "ip": "10.0.0.50",
+      "hostname": "db-server-08",
+      "service": "SMTP"
+    },
+    "rule_triggered": "malware_communication",
+    "evidence": {
+      "event_count": 30,
+      "time_window": "34 minutes",
+      "usernames_attempted": [
+        "ryan59",
+        "scott25",
+        "cassandra63",
+        "colleen59",
+        "brianwilson",
+        "tashathompson",
+        "steven20",
+        "rachelbryan"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "open",
+    "assigned_to": null,
+    "created_at": "2025-08-08T17:28:31.454565Z",
+    "updated_at": "2025-08-08T17:28:31.454565Z"
+  },
+  {
+    "alert_id": "alert_a463b7f6",
+    "timestamp": "2025-08-09T04:50:24.488781Z",
+    "title": "Port Scan Activity",
+    "description": "port scan activity from external source",
+    "severity": "medium",
+    "category": "data_loss",
+    "source": {
+      "ip": "203.0.113.200",
+      "country": "Tajikistan",
+      "asn": "AS71428"
+    },
+    "target": {
+      "ip": "172.16.0.10",
+      "hostname": "mail-server-08",
+      "service": "SSH"
+    },
+    "rule_triggered": "port_scan_activity",
+    "evidence": {
+      "event_count": 47,
+      "time_window": "4 minutes",
+      "usernames_attempted": [
+        "zlindsey",
+        "qdunn",
+        "alisonblevins",
+        "cwells",
+        "qbryan",
+        "tammyshah",
+        "jacoblester",
+        "brian75"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "investigating",
+    "assigned_to": null,
+    "created_at": "2025-08-09T04:50:24.488781Z",
+    "updated_at": "2025-08-09T04:50:24.488781Z"
+  },
+  {
+    "alert_id": "alert_55d0ad46",
+    "timestamp": "2025-08-08T14:24:17.447124Z",
+    "title": "Data Exfiltration Attempt",
+    "description": "data exfiltration attempt from external source",
+    "severity": "critical",
+    "category": "network",
+    "source": {
+      "ip": "198.51.100.50",
+      "country": "Cook Islands",
+      "asn": "AS76841"
+    },
+    "target": {
+      "ip": "192.168.1.30",
+      "hostname": "web-server-03",
+      "service": "SMTP"
+    },
+    "rule_triggered": "data_exfiltration_attempt",
+    "evidence": {
+      "event_count": 25,
+      "time_window": "44 minutes",
+      "usernames_attempted": [
+        "william66",
+        "nathancurtis",
+        "cory19"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "open",
+    "assigned_to": null,
+    "created_at": "2025-08-08T14:24:17.447124Z",
+    "updated_at": "2025-08-08T14:24:17.447124Z"
+  },
+  {
+    "alert_id": "alert_f2c97689",
+    "timestamp": "2025-08-08T11:12:44.939969Z",
+    "title": "Port Scan Activity",
+    "description": "port scan activity from external source",
+    "severity": "critical",
+    "category": "network",
+    "source": {
+      "ip": "203.0.113.45",
+      "country": "Belarus",
+      "asn": "AS69746"
+    },
+    "target": {
+      "ip": "10.0.0.50",
+      "hostname": "mail-server-08",
+      "service": "SMTP"
+    },
+    "rule_triggered": "port_scan_activity",
+    "evidence": {
+      "event_count": 14,
+      "time_window": "26 minutes",
+      "usernames_attempted": [
+        "millercharles",
+        "shawnmurphy",
+        "sharonswanson",
+        "thomaskelley"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "investigating",
+    "assigned_to": null,
+    "created_at": "2025-08-08T11:12:44.939969Z",
+    "updated_at": "2025-08-08T11:12:44.939969Z"
+  },
+  {
+    "alert_id": "alert_c0a94c3c",
+    "timestamp": "2025-08-08T16:12:43.315534Z",
+    "title": "Data Exfiltration Attempt",
+    "description": "data exfiltration attempt from external source",
+    "severity": "high",
+    "category": "network",
+    "source": {
+      "ip": "192.0.2.150",
+      "country": "Uzbekistan",
+      "asn": "AS56510"
+    },
+    "target": {
+      "ip": "192.168.1.20",
+      "hostname": "mail-server-09",
+      "service": "SMTP"
+    },
+    "rule_triggered": "data_exfiltration_attempt",
+    "evidence": {
+      "event_count": 30,
+      "time_window": "21 minutes",
+      "usernames_attempted": [
+        "cory04",
+        "isolis",
+        "pearsonjason",
+        "qlewis",
+        "hhicks",
+        "perezlaura",
+        "ljones"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "resolved",
+    "assigned_to": null,
+    "created_at": "2025-08-08T16:12:43.315534Z",
+    "updated_at": "2025-08-08T16:12:43.315534Z"
+  },
+  {
+    "alert_id": "alert_c37e20b2",
+    "timestamp": "2025-08-08T23:28:48.383604Z",
+    "title": "Suspicious Login Pattern",
+    "description": "suspicious login pattern from external source",
+    "severity": "high",
+    "category": "network",
+    "source": {
+      "ip": "203.0.113.45",
+      "country": "Spain",
+      "asn": "AS50940"
+    },
+    "target": {
+      "ip": "192.168.1.20",
+      "hostname": "mail-server-08",
+      "service": "SMTP"
+    },
+    "rule_triggered": "suspicious_login_pattern",
+    "evidence": {
+      "event_count": 20,
+      "time_window": "7 minutes",
+      "usernames_attempted": [
+        "kreeves",
+        "youngsheri",
+        "glenncastillo",
+        "hcole",
+        "reneeriley",
+        "stanleytaylor",
+        "mirandagarcia",
+        "wknight"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "open",
+    "assigned_to": null,
+    "created_at": "2025-08-08T23:28:48.383604Z",
+    "updated_at": "2025-08-08T23:28:48.383604Z"
+  },
+  {
+    "alert_id": "alert_74bcbbde",
+    "timestamp": "2025-08-09T03:32:16.633156Z",
+    "title": "Privilege Escalation",
+    "description": "privilege escalation from external source",
+    "severity": "critical",
+    "category": "data_loss",
+    "source": {
+      "ip": "192.0.2.150",
+      "country": "Vanuatu",
+      "asn": "AS94740"
+    },
+    "target": {
+      "ip": "172.16.0.20",
+      "hostname": "db-server-06",
+      "service": "SSH"
+    },
+    "rule_triggered": "privilege_escalation",
+    "evidence": {
+      "event_count": 19,
+      "time_window": "22 minutes",
+      "usernames_attempted": [
+        "adam77",
+        "mstanley",
+        "stephanieprice",
+        "natalie31",
+        "rsmith",
+        "ariana36"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "investigating",
+    "assigned_to": null,
+    "created_at": "2025-08-09T03:32:16.633156Z",
+    "updated_at": "2025-08-09T03:32:16.633156Z"
+  },
+  {
+    "alert_id": "alert_441f8e72",
+    "timestamp": "2025-08-08T19:40:16.547781Z",
+    "title": "Privilege Escalation",
+    "description": "privilege escalation from external source",
+    "severity": "medium",
+    "category": "network",
+    "source": {
+      "ip": "203.0.113.45",
+      "country": "Philippines",
+      "asn": "AS24598"
+    },
+    "target": {
+      "ip": "10.0.0.100",
+      "hostname": "web-server-07",
+      "service": "HTTP"
+    },
+    "rule_triggered": "privilege_escalation",
+    "evidence": {
+      "event_count": 49,
+      "time_window": "46 minutes",
+      "usernames_attempted": [
+        "debrabailey",
+        "chavezkristina",
+        "mariah70",
+        "christopherray",
+        "alexandersierra",
+        "rayjoseph",
+        "freemanwilliam"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "investigating",
+    "assigned_to": null,
+    "created_at": "2025-08-08T19:40:16.547781Z",
+    "updated_at": "2025-08-08T19:40:16.547781Z"
+  },
+  {
+    "alert_id": "alert_1063bcd5",
+    "timestamp": "2025-08-08T16:32:53.754947Z",
+    "title": "Malware Communication",
+    "description": "malware communication from external source",
+    "severity": "medium",
+    "category": "network",
+    "source": {
+      "ip": "192.0.2.150",
+      "country": "Qatar",
+      "asn": "AS49818"
+    },
+    "target": {
+      "ip": "172.16.0.10",
+      "hostname": "db-server-07",
+      "service": "SSH"
+    },
+    "rule_triggered": "malware_communication",
+    "evidence": {
+      "event_count": 26,
+      "time_window": "12 minutes",
+      "usernames_attempted": [
+        "opatterson",
+        "christina35",
+        "carrie09"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "open",
+    "assigned_to": null,
+    "created_at": "2025-08-08T16:32:53.754947Z",
+    "updated_at": "2025-08-08T16:32:53.754947Z"
+  },
+  {
+    "alert_id": "alert_40e51300",
+    "timestamp": "2025-08-08T19:38:28.131353Z",
+    "title": "Port Scan Activity",
+    "description": "port scan activity from external source",
+    "severity": "high",
+    "category": "data_loss",
+    "source": {
+      "ip": "192.0.2.88",
+      "country": "Fiji",
+      "asn": "AS21796"
+    },
+    "target": {
+      "ip": "192.168.1.10",
+      "hostname": "db-server-01",
+      "service": "HTTPS"
+    },
+    "rule_triggered": "port_scan_activity",
+    "evidence": {
+      "event_count": 46,
+      "time_window": "41 minutes",
+      "usernames_attempted": [
+        "angela51",
+        "tmartinez",
+        "gary05",
+        "lindabrooks"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "resolved",
+    "assigned_to": null,
+    "created_at": "2025-08-08T19:38:28.131353Z",
+    "updated_at": "2025-08-08T19:38:28.131353Z"
+  },
+  {
+    "alert_id": "alert_407cf217",
+    "timestamp": "2025-08-08T19:41:42.811564Z",
+    "title": "Brute Force Attack Detected",
+    "description": "brute force attack detected from external source",
+    "severity": "high",
+    "category": "malware",
+    "source": {
+      "ip": "203.0.113.200",
+      "country": "Trinidad and Tobago",
+      "asn": "AS27104"
+    },
+    "target": {
+      "ip": "192.168.1.30",
+      "hostname": "web-server-04",
+      "service": "SMTP"
+    },
+    "rule_triggered": "brute_force_attack_detected",
+    "evidence": {
+      "event_count": 33,
+      "time_window": "31 minutes",
+      "usernames_attempted": [
+        "bramirez",
+        "johnsondouglas",
+        "christopher66",
+        "pnichols"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "open",
+    "assigned_to": null,
+    "created_at": "2025-08-08T19:41:42.811564Z",
+    "updated_at": "2025-08-08T19:41:42.811564Z"
+  },
+  {
+    "alert_id": "alert_db662eff",
+    "timestamp": "2025-08-09T04:12:37.622560Z",
+    "title": "Malware Communication",
+    "description": "malware communication from external source",
+    "severity": "critical",
+    "category": "data_loss",
+    "source": {
+      "ip": "192.0.2.150",
+      "country": "Slovenia",
+      "asn": "AS21778"
+    },
+    "target": {
+      "ip": "192.168.1.10",
+      "hostname": "mail-server-01",
+      "service": "HTTP"
+    },
+    "rule_triggered": "malware_communication",
+    "evidence": {
+      "event_count": 8,
+      "time_window": "48 minutes",
+      "usernames_attempted": [
+        "hmiles",
+        "wilsonmichael",
+        "mitchellkimberly",
+        "barkerhailey",
+        "lindsaytodd"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "investigating",
+    "assigned_to": null,
+    "created_at": "2025-08-09T04:12:37.622560Z",
+    "updated_at": "2025-08-09T04:12:37.622560Z"
+  },
+  {
+    "alert_id": "alert_96f0ea71",
+    "timestamp": "2025-08-08T08:43:51.494272Z",
+    "title": "Suspicious Login Pattern",
+    "description": "suspicious login pattern from external source",
+    "severity": "medium",
+    "category": "authentication",
+    "source": {
+      "ip": "192.0.2.150",
+      "country": "Belize",
+      "asn": "AS97771"
+    },
+    "target": {
+      "ip": "172.16.0.10",
+      "hostname": "web-server-02",
+      "service": "HTTP"
+    },
+    "rule_triggered": "suspicious_login_pattern",
+    "evidence": {
+      "event_count": 28,
+      "time_window": "38 minutes",
+      "usernames_attempted": [
+        "mariahwade",
+        "justinmartinez",
+        "tjohnson",
+        "stevenzimmerman",
+        "johnsonkatherine",
+        "teresaking"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "resolved",
+    "assigned_to": null,
+    "created_at": "2025-08-08T08:43:51.494272Z",
+    "updated_at": "2025-08-08T08:43:51.494272Z"
+  },
+  {
+    "alert_id": "alert_b0aa258f",
+    "timestamp": "2025-08-08T09:14:48.465898Z",
+    "title": "Brute Force Attack Detected",
+    "description": "brute force attack detected from external source",
+    "severity": "high",
+    "category": "authentication",
+    "source": {
+      "ip": "203.0.113.200",
+      "country": "Guinea-Bissau",
+      "asn": "AS94235"
+    },
+    "target": {
+      "ip": "172.16.0.10",
+      "hostname": "mail-server-08",
+      "service": "HTTPS"
+    },
+    "rule_triggered": "brute_force_attack_detected",
+    "evidence": {
+      "event_count": 12,
+      "time_window": "13 minutes",
+      "usernames_attempted": [
+        "andrew41",
+        "sarapowell",
+        "fmendoza"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "resolved",
+    "assigned_to": null,
+    "created_at": "2025-08-08T09:14:48.465898Z",
+    "updated_at": "2025-08-08T09:14:48.465898Z"
+  },
+  {
+    "alert_id": "alert_4a8aed58",
+    "timestamp": "2025-08-08T18:15:30.171838Z",
+    "title": "Port Scan Activity",
+    "description": "port scan activity from external source",
+    "severity": "medium",
+    "category": "authentication",
+    "source": {
+      "ip": "198.51.100.50",
+      "country": "Wallis and Futuna",
+      "asn": "AS68766"
+    },
+    "target": {
+      "ip": "10.0.0.50",
+      "hostname": "mail-server-04",
+      "service": "HTTPS"
+    },
+    "rule_triggered": "port_scan_activity",
+    "evidence": {
+      "event_count": 37,
+      "time_window": "40 minutes",
+      "usernames_attempted": [
+        "michaelmeyer",
+        "wualicia",
+        "jonathon99",
+        "theresa73",
+        "alexmurray",
+        "bergererica",
+        "donaldherman"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "investigating",
+    "assigned_to": null,
+    "created_at": "2025-08-08T18:15:30.171838Z",
+    "updated_at": "2025-08-08T18:15:30.171838Z"
+  },
+  {
+    "alert_id": "alert_eb9c109d",
+    "timestamp": "2025-08-09T06:05:07.444520Z",
+    "title": "Privilege Escalation",
+    "description": "privilege escalation from external source",
+    "severity": "high",
+    "category": "malware",
+    "source": {
+      "ip": "203.0.113.45",
+      "country": "Mauritius",
+      "asn": "AS67394"
+    },
+    "target": {
+      "ip": "10.0.0.100",
+      "hostname": "db-server-07",
+      "service": "HTTPS"
+    },
+    "rule_triggered": "privilege_escalation",
+    "evidence": {
+      "event_count": 43,
+      "time_window": "23 minutes",
+      "usernames_attempted": [
+        "qmcdonald",
+        "robinsondavid",
+        "longamanda",
+        "thompsonsuzanne",
+        "jonesbrian",
+        "haneyclaudia",
+        "alexandria98",
+        "laurengarcia"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "resolved",
+    "assigned_to": null,
+    "created_at": "2025-08-09T06:05:07.444520Z",
+    "updated_at": "2025-08-09T06:05:07.444520Z"
+  },
+  {
+    "alert_id": "alert_72620c2d",
+    "timestamp": "2025-08-08T22:37:41.948917Z",
+    "title": "Data Exfiltration Attempt",
+    "description": "data exfiltration attempt from external source",
+    "severity": "high",
+    "category": "malware",
+    "source": {
+      "ip": "192.0.2.88",
+      "country": "Greece",
+      "asn": "AS35613"
+    },
+    "target": {
+      "ip": "192.168.1.10",
+      "hostname": "web-server-02",
+      "service": "HTTP"
+    },
+    "rule_triggered": "data_exfiltration_attempt",
+    "evidence": {
+      "event_count": 35,
+      "time_window": "34 minutes",
+      "usernames_attempted": [
+        "sosamichael",
+        "beverly36",
+        "charles41",
+        "brianrobinson",
+        "ostevenson",
+        "erica60",
+        "charlesjones"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "resolved",
+    "assigned_to": null,
+    "created_at": "2025-08-08T22:37:41.948917Z",
+    "updated_at": "2025-08-08T22:37:41.948917Z"
+  },
+  {
+    "alert_id": "alert_8793f08d",
+    "timestamp": "2025-08-08T10:30:32.772922Z",
+    "title": "Malware Communication",
+    "description": "malware communication from external source",
+    "severity": "high",
+    "category": "malware",
+    "source": {
+      "ip": "192.0.2.88",
+      "country": "Netherlands",
+      "asn": "AS82052"
+    },
+    "target": {
+      "ip": "10.0.0.100",
+      "hostname": "web-server-07",
+      "service": "HTTP"
+    },
+    "rule_triggered": "malware_communication",
+    "evidence": {
+      "event_count": 19,
+      "time_window": "22 minutes",
+      "usernames_attempted": [
+        "vanderson",
+        "erika26",
+        "donaldduncan",
+        "bcohen"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "open",
+    "assigned_to": null,
+    "created_at": "2025-08-08T10:30:32.772922Z",
+    "updated_at": "2025-08-08T10:30:32.772922Z"
+  },
+  {
+    "alert_id": "alert_c5fafc84",
+    "timestamp": "2025-08-08T21:51:03.508804Z",
+    "title": "Data Exfiltration Attempt",
+    "description": "data exfiltration attempt from external source",
+    "severity": "medium",
+    "category": "data_loss",
+    "source": {
+      "ip": "203.0.113.45",
+      "country": "Togo",
+      "asn": "AS36777"
+    },
+    "target": {
+      "ip": "192.168.1.30",
+      "hostname": "web-server-06",
+      "service": "SMTP"
+    },
+    "rule_triggered": "data_exfiltration_attempt",
+    "evidence": {
+      "event_count": 35,
+      "time_window": "1 minutes",
+      "usernames_attempted": [
+        "melindabaker",
+        "martinaaron",
+        "stephanie92",
+        "brenda95",
+        "danielle41"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "resolved",
+    "assigned_to": null,
+    "created_at": "2025-08-08T21:51:03.508804Z",
+    "updated_at": "2025-08-08T21:51:03.508804Z"
+  },
+  {
+    "alert_id": "alert_23ffa07a",
+    "timestamp": "2025-08-08T10:29:06.874305Z",
+    "title": "Malware Communication",
+    "description": "malware communication from external source",
+    "severity": "medium",
+    "category": "network",
+    "source": {
+      "ip": "192.0.2.150",
+      "country": "Saint Pierre and Miquelon",
+      "asn": "AS37642"
+    },
+    "target": {
+      "ip": "10.0.0.100",
+      "hostname": "db-server-02",
+      "service": "HTTP"
+    },
+    "rule_triggered": "malware_communication",
+    "evidence": {
+      "event_count": 33,
+      "time_window": "7 minutes",
+      "usernames_attempted": [
+        "smithmichael",
+        "john08",
+        "nelsonkimberly",
+        "robert69"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "investigating",
+    "assigned_to": null,
+    "created_at": "2025-08-08T10:29:06.874305Z",
+    "updated_at": "2025-08-08T10:29:06.874305Z"
+  },
+  {
+    "alert_id": "alert_eb824e9f",
+    "timestamp": "2025-08-08T11:19:52.530075Z",
+    "title": "Suspicious Login Pattern",
+    "description": "suspicious login pattern from external source",
+    "severity": "high",
+    "category": "malware",
+    "source": {
+      "ip": "192.0.2.88",
+      "country": "Bolivia",
+      "asn": "AS44348"
+    },
+    "target": {
+      "ip": "10.0.0.50",
+      "hostname": "db-server-02",
+      "service": "HTTPS"
+    },
+    "rule_triggered": "suspicious_login_pattern",
+    "evidence": {
+      "event_count": 5,
+      "time_window": "8 minutes",
+      "usernames_attempted": [
+        "fsexton",
+        "jeffrey62",
+        "amanda20",
+        "ismith"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "investigating",
+    "assigned_to": null,
+    "created_at": "2025-08-08T11:19:52.530075Z",
+    "updated_at": "2025-08-08T11:19:52.530075Z"
+  },
+  {
+    "alert_id": "alert_dd632b1e",
+    "timestamp": "2025-08-08T18:53:49.829853Z",
+    "title": "Malware Communication",
+    "description": "malware communication from external source",
+    "severity": "high",
+    "category": "network",
+    "source": {
+      "ip": "203.0.113.45",
+      "country": "Mayotte",
+      "asn": "AS97687"
+    },
+    "target": {
+      "ip": "172.16.0.10",
+      "hostname": "mail-server-06",
+      "service": "SMTP"
+    },
+    "rule_triggered": "malware_communication",
+    "evidence": {
+      "event_count": 6,
+      "time_window": "32 minutes",
+      "usernames_attempted": [
+        "julia64",
+        "douglasjenna",
+        "loverobert",
+        "jessicadunn",
+        "jefferytorres",
+        "mary13",
+        "gbeard",
+        "wendy01"
+      ]
+    },
+    "recommended_actions": [
+      "Investigate source IP",
+      "Check for successful logins",
+      "Consider blocking IP"
+    ],
+    "status": "open",
+    "assigned_to": null,
+    "created_at": "2025-08-08T18:53:49.829853Z",
+    "updated_at": "2025-08-08T18:53:49.829853Z"
+  }
+]

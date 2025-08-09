@@ -1,0 +1,1678 @@
+[
+  {
+    "id": "susp_activity_3c1f7d5c",
+    "timestamp": "2025-08-08T12:29:45.327962Z",
+    "activity_type": "port_scan",
+    "severity": "medium",
+    "confidence": 0.79,
+    "description": "Systematic scanning of multiple ports detected",
+    "source_ip": "198.51.100.123",
+    "target_ip": "172.16.0.20",
+    "target_service": "SMTP",
+    "event_count": 7,
+    "time_window": "17m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002"
+    ],
+    "indicators": {
+      "ports_scanned": 593,
+      "scan_rate": "66 ports/sec",
+      "target_hosts": 6
+    },
+    "mitigation_suggestions": [
+      "Block scanning IP",
+      "Enable port scan detection",
+      "Review firewall rules"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_a1e157bb",
+    "timestamp": "2025-08-09T00:43:04.600572Z",
+    "activity_type": "port_scan",
+    "severity": "high",
+    "confidence": 0.89,
+    "description": "Systematic scanning of multiple ports detected",
+    "source_ip": "203.0.113.200",
+    "target_ip": "192.168.1.20",
+    "target_service": "FTP",
+    "event_count": 5,
+    "time_window": "5m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007",
+      "log_id_008"
+    ],
+    "indicators": {
+      "ports_scanned": 342,
+      "scan_rate": "57 ports/sec",
+      "target_hosts": 2
+    },
+    "mitigation_suggestions": [
+      "Block scanning IP",
+      "Enable port scan detection",
+      "Review firewall rules"
+    ],
+    "status": "investigating",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_64db9c9d",
+    "timestamp": "2025-08-08T20:07:12.431778Z",
+    "activity_type": "data_exfiltration",
+    "severity": "high",
+    "confidence": 0.9,
+    "description": "Unusual data transfer patterns suggesting data theft",
+    "source_ip": "198.51.100.50",
+    "target_ip": "10.0.0.50",
+    "target_service": "SMTP",
+    "event_count": 14,
+    "time_window": "17m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_1430167a",
+    "timestamp": "2025-08-08T12:25:27.267562Z",
+    "activity_type": "malware_detection",
+    "severity": "high",
+    "confidence": 0.93,
+    "description": "Malicious software activity detected",
+    "source_ip": "198.51.100.50",
+    "target_ip": "192.168.1.10",
+    "target_service": "FTP",
+    "event_count": 49,
+    "time_window": "1m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007",
+      "log_id_008",
+      "log_id_009"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "resolved",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_47988863",
+    "timestamp": "2025-08-09T04:00:03.111151Z",
+    "activity_type": "ddos_attack",
+    "severity": "critical",
+    "confidence": 0.85,
+    "description": "Distributed denial of service attack in progress",
+    "source_ip": "203.0.113.45",
+    "target_ip": "192.168.1.20",
+    "target_service": "SMTP",
+    "event_count": 39,
+    "time_window": "28m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005"
+    ],
+    "indicators": {
+      "request_rate": "3746 req/sec",
+      "source_ips": 516,
+      "bandwidth_consumed": "706 Mbps"
+    },
+    "mitigation_suggestions": [
+      "Enable DDoS protection",
+      "Contact ISP for upstream filtering",
+      "Scale infrastructure"
+    ],
+    "status": "resolved",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_537720ba",
+    "timestamp": "2025-08-08T23:01:09.624948Z",
+    "activity_type": "data_exfiltration",
+    "severity": "high",
+    "confidence": 0.82,
+    "description": "Unusual data transfer patterns suggesting data theft",
+    "source_ip": "192.0.2.150",
+    "target_ip": "172.16.0.20",
+    "target_service": "HTTP",
+    "event_count": 37,
+    "time_window": "7m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007",
+      "log_id_008",
+      "log_id_009"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "resolved",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_b1ac8657",
+    "timestamp": "2025-08-09T07:10:33.530509Z",
+    "activity_type": "privilege_escalation",
+    "severity": "medium",
+    "confidence": 0.74,
+    "description": "Attempt to gain elevated system privileges",
+    "source_ip": "203.0.113.200",
+    "target_ip": "192.168.1.10",
+    "target_service": "FTP",
+    "event_count": 17,
+    "time_window": "24m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "investigating",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_86ed63b9",
+    "timestamp": "2025-08-09T07:09:19.267181Z",
+    "activity_type": "brute_force_attack",
+    "severity": "critical",
+    "confidence": 0.84,
+    "description": "Multiple failed login attempts detected from external source",
+    "source_ip": "203.0.113.200",
+    "target_ip": "192.168.1.20",
+    "target_service": "HTTPS",
+    "event_count": 42,
+    "time_window": "7m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004"
+    ],
+    "indicators": {
+      "failed_attempts": 31,
+      "unique_usernames": 19,
+      "time_span_seconds": 353
+    },
+    "mitigation_suggestions": [
+      "Block source IP",
+      "Enable account lockout",
+      "Implement rate limiting"
+    ],
+    "status": "resolved",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_fcd1042f",
+    "timestamp": "2025-08-09T04:59:48.167187Z",
+    "activity_type": "port_scan",
+    "severity": "medium",
+    "confidence": 0.94,
+    "description": "Systematic scanning of multiple ports detected",
+    "source_ip": "198.51.100.123",
+    "target_ip": "192.168.1.20",
+    "target_service": "SSH",
+    "event_count": 10,
+    "time_window": "5m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007",
+      "log_id_008"
+    ],
+    "indicators": {
+      "ports_scanned": 204,
+      "scan_rate": "64 ports/sec",
+      "target_hosts": 4
+    },
+    "mitigation_suggestions": [
+      "Block scanning IP",
+      "Enable port scan detection",
+      "Review firewall rules"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_d273e506",
+    "timestamp": "2025-08-08T14:09:57.284150Z",
+    "activity_type": "brute_force_attack",
+    "severity": "critical",
+    "confidence": 0.77,
+    "description": "Multiple failed login attempts detected from external source",
+    "source_ip": "198.51.100.123",
+    "target_ip": "192.168.1.10",
+    "target_service": "FTP",
+    "event_count": 46,
+    "time_window": "23m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006"
+    ],
+    "indicators": {
+      "failed_attempts": 69,
+      "unique_usernames": 6,
+      "time_span_seconds": 1605
+    },
+    "mitigation_suggestions": [
+      "Block source IP",
+      "Enable account lockout",
+      "Implement rate limiting"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_109fe97d",
+    "timestamp": "2025-08-08T18:55:29.241325Z",
+    "activity_type": "malware_detection",
+    "severity": "medium",
+    "confidence": 0.77,
+    "description": "Malicious software activity detected",
+    "source_ip": "203.0.113.45",
+    "target_ip": "192.168.1.10",
+    "target_service": "HTTP",
+    "event_count": 30,
+    "time_window": "23m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_eb3de127",
+    "timestamp": "2025-08-08T19:45:40.042834Z",
+    "activity_type": "brute_force_attack",
+    "severity": "medium",
+    "confidence": 0.89,
+    "description": "Multiple failed login attempts detected from external source",
+    "source_ip": "203.0.113.200",
+    "target_ip": "172.16.0.20",
+    "target_service": "SMTP",
+    "event_count": 22,
+    "time_window": "1m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005"
+    ],
+    "indicators": {
+      "failed_attempts": 23,
+      "unique_usernames": 18,
+      "time_span_seconds": 1265
+    },
+    "mitigation_suggestions": [
+      "Block source IP",
+      "Enable account lockout",
+      "Implement rate limiting"
+    ],
+    "status": "resolved",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_3011abbc",
+    "timestamp": "2025-08-08T20:19:48.079637Z",
+    "activity_type": "brute_force_attack",
+    "severity": "critical",
+    "confidence": 0.85,
+    "description": "Multiple failed login attempts detected from external source",
+    "source_ip": "192.0.2.150",
+    "target_ip": "172.16.0.20",
+    "target_service": "HTTP",
+    "event_count": 21,
+    "time_window": "14m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003"
+    ],
+    "indicators": {
+      "failed_attempts": 68,
+      "unique_usernames": 19,
+      "time_span_seconds": 365
+    },
+    "mitigation_suggestions": [
+      "Block source IP",
+      "Enable account lockout",
+      "Implement rate limiting"
+    ],
+    "status": "investigating",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_5e3803f3",
+    "timestamp": "2025-08-08T18:44:23.226027Z",
+    "activity_type": "lateral_movement",
+    "severity": "high",
+    "confidence": 0.78,
+    "description": "Suspicious movement between network segments",
+    "source_ip": "198.51.100.123",
+    "target_ip": "10.0.0.100",
+    "target_service": "SSH",
+    "event_count": 24,
+    "time_window": "4m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_6bc2f5bc",
+    "timestamp": "2025-08-09T06:48:35.420366Z",
+    "activity_type": "malware_detection",
+    "severity": "medium",
+    "confidence": 0.83,
+    "description": "Malicious software activity detected",
+    "source_ip": "203.0.113.200",
+    "target_ip": "192.168.1.10",
+    "target_service": "HTTPS",
+    "event_count": 23,
+    "time_window": "8m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_348f0603",
+    "timestamp": "2025-08-08T12:07:12.734936Z",
+    "activity_type": "port_scan",
+    "severity": "critical",
+    "confidence": 0.75,
+    "description": "Systematic scanning of multiple ports detected",
+    "source_ip": "198.51.100.123",
+    "target_ip": "10.0.0.100",
+    "target_service": "HTTP",
+    "event_count": 36,
+    "time_window": "23m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007",
+      "log_id_008",
+      "log_id_009"
+    ],
+    "indicators": {
+      "ports_scanned": 82,
+      "scan_rate": "50 ports/sec",
+      "target_hosts": 9
+    },
+    "mitigation_suggestions": [
+      "Block scanning IP",
+      "Enable port scan detection",
+      "Review firewall rules"
+    ],
+    "status": "resolved",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_d0d40a64",
+    "timestamp": "2025-08-08T17:17:13.317734Z",
+    "activity_type": "privilege_escalation",
+    "severity": "medium",
+    "confidence": 0.92,
+    "description": "Attempt to gain elevated system privileges",
+    "source_ip": "192.0.2.150",
+    "target_ip": "10.0.0.100",
+    "target_service": "FTP",
+    "event_count": 28,
+    "time_window": "10m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_b1e73a3e",
+    "timestamp": "2025-08-09T07:53:29.297147Z",
+    "activity_type": "lateral_movement",
+    "severity": "medium",
+    "confidence": 0.91,
+    "description": "Suspicious movement between network segments",
+    "source_ip": "198.51.100.50",
+    "target_ip": "192.168.1.10",
+    "target_service": "SSH",
+    "event_count": 19,
+    "time_window": "30m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "investigating",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_ecd9353a",
+    "timestamp": "2025-08-09T02:43:11.113323Z",
+    "activity_type": "ddos_attack",
+    "severity": "critical",
+    "confidence": 0.93,
+    "description": "Distributed denial of service attack in progress",
+    "source_ip": "203.0.113.45",
+    "target_ip": "10.0.0.100",
+    "target_service": "SSH",
+    "event_count": 6,
+    "time_window": "1m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005"
+    ],
+    "indicators": {
+      "request_rate": "4262 req/sec",
+      "source_ips": 340,
+      "bandwidth_consumed": "493 Mbps"
+    },
+    "mitigation_suggestions": [
+      "Enable DDoS protection",
+      "Contact ISP for upstream filtering",
+      "Scale infrastructure"
+    ],
+    "status": "resolved",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_e98628c9",
+    "timestamp": "2025-08-09T06:44:48.143828Z",
+    "activity_type": "ddos_attack",
+    "severity": "medium",
+    "confidence": 0.72,
+    "description": "Distributed denial of service attack in progress",
+    "source_ip": "192.0.2.150",
+    "target_ip": "10.0.0.100",
+    "target_service": "SMTP",
+    "event_count": 49,
+    "time_window": "19m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007",
+      "log_id_008",
+      "log_id_009"
+    ],
+    "indicators": {
+      "request_rate": "1564 req/sec",
+      "source_ips": 127,
+      "bandwidth_consumed": "673 Mbps"
+    },
+    "mitigation_suggestions": [
+      "Enable DDoS protection",
+      "Contact ISP for upstream filtering",
+      "Scale infrastructure"
+    ],
+    "status": "investigating",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_50edf0e1",
+    "timestamp": "2025-08-09T04:46:45.946990Z",
+    "activity_type": "privilege_escalation",
+    "severity": "critical",
+    "confidence": 0.72,
+    "description": "Attempt to gain elevated system privileges",
+    "source_ip": "192.0.2.150",
+    "target_ip": "10.0.0.50",
+    "target_service": "SSH",
+    "event_count": 37,
+    "time_window": "26m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_adc9630a",
+    "timestamp": "2025-08-08T21:52:32.945391Z",
+    "activity_type": "ddos_attack",
+    "severity": "critical",
+    "confidence": 0.93,
+    "description": "Distributed denial of service attack in progress",
+    "source_ip": "192.0.2.150",
+    "target_ip": "172.16.0.20",
+    "target_service": "HTTP",
+    "event_count": 10,
+    "time_window": "17m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005"
+    ],
+    "indicators": {
+      "request_rate": "7818 req/sec",
+      "source_ips": 674,
+      "bandwidth_consumed": "576 Mbps"
+    },
+    "mitigation_suggestions": [
+      "Enable DDoS protection",
+      "Contact ISP for upstream filtering",
+      "Scale infrastructure"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_b33e18f9",
+    "timestamp": "2025-08-08T13:24:56.526902Z",
+    "activity_type": "port_scan",
+    "severity": "medium",
+    "confidence": 0.79,
+    "description": "Systematic scanning of multiple ports detected",
+    "source_ip": "203.0.113.45",
+    "target_ip": "192.168.1.20",
+    "target_service": "HTTPS",
+    "event_count": 13,
+    "time_window": "9m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007",
+      "log_id_008"
+    ],
+    "indicators": {
+      "ports_scanned": 788,
+      "scan_rate": "71 ports/sec",
+      "target_hosts": 10
+    },
+    "mitigation_suggestions": [
+      "Block scanning IP",
+      "Enable port scan detection",
+      "Review firewall rules"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_0306cff1",
+    "timestamp": "2025-08-08T14:21:36.354397Z",
+    "activity_type": "lateral_movement",
+    "severity": "high",
+    "confidence": 0.76,
+    "description": "Suspicious movement between network segments",
+    "source_ip": "192.0.2.88",
+    "target_ip": "172.16.0.10",
+    "target_service": "HTTP",
+    "event_count": 25,
+    "time_window": "28m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_655b9bc1",
+    "timestamp": "2025-08-09T02:41:05.577284Z",
+    "activity_type": "ddos_attack",
+    "severity": "high",
+    "confidence": 0.76,
+    "description": "Distributed denial of service attack in progress",
+    "source_ip": "203.0.113.45",
+    "target_ip": "192.168.1.10",
+    "target_service": "SMTP",
+    "event_count": 35,
+    "time_window": "13m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006"
+    ],
+    "indicators": {
+      "request_rate": "1007 req/sec",
+      "source_ips": 277,
+      "bandwidth_consumed": "692 Mbps"
+    },
+    "mitigation_suggestions": [
+      "Enable DDoS protection",
+      "Contact ISP for upstream filtering",
+      "Scale infrastructure"
+    ],
+    "status": "investigating",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_65cea2fb",
+    "timestamp": "2025-08-09T01:53:17.789226Z",
+    "activity_type": "data_exfiltration",
+    "severity": "medium",
+    "confidence": 0.89,
+    "description": "Unusual data transfer patterns suggesting data theft",
+    "source_ip": "203.0.113.200",
+    "target_ip": "192.168.1.30",
+    "target_service": "HTTP",
+    "event_count": 50,
+    "time_window": "2m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_834dea1e",
+    "timestamp": "2025-08-09T07:26:14.070191Z",
+    "activity_type": "port_scan",
+    "severity": "critical",
+    "confidence": 0.82,
+    "description": "Systematic scanning of multiple ports detected",
+    "source_ip": "198.51.100.50",
+    "target_ip": "192.168.1.10",
+    "target_service": "SMTP",
+    "event_count": 38,
+    "time_window": "21m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003"
+    ],
+    "indicators": {
+      "ports_scanned": 721,
+      "scan_rate": "16 ports/sec",
+      "target_hosts": 8
+    },
+    "mitigation_suggestions": [
+      "Block scanning IP",
+      "Enable port scan detection",
+      "Review firewall rules"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_d9a24e7f",
+    "timestamp": "2025-08-08T09:09:10.736683Z",
+    "activity_type": "port_scan",
+    "severity": "high",
+    "confidence": 0.72,
+    "description": "Systematic scanning of multiple ports detected",
+    "source_ip": "203.0.113.45",
+    "target_ip": "172.16.0.10",
+    "target_service": "SSH",
+    "event_count": 20,
+    "time_window": "14m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004"
+    ],
+    "indicators": {
+      "ports_scanned": 627,
+      "scan_rate": "78 ports/sec",
+      "target_hosts": 7
+    },
+    "mitigation_suggestions": [
+      "Block scanning IP",
+      "Enable port scan detection",
+      "Review firewall rules"
+    ],
+    "status": "investigating",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_60214046",
+    "timestamp": "2025-08-09T07:35:16.164485Z",
+    "activity_type": "data_exfiltration",
+    "severity": "critical",
+    "confidence": 0.89,
+    "description": "Unusual data transfer patterns suggesting data theft",
+    "source_ip": "203.0.113.200",
+    "target_ip": "172.16.0.10",
+    "target_service": "HTTP",
+    "event_count": 33,
+    "time_window": "12m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007",
+      "log_id_008",
+      "log_id_009"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_2fe34d05",
+    "timestamp": "2025-08-09T05:04:11.923622Z",
+    "activity_type": "data_exfiltration",
+    "severity": "high",
+    "confidence": 0.8,
+    "description": "Unusual data transfer patterns suggesting data theft",
+    "source_ip": "192.0.2.88",
+    "target_ip": "172.16.0.20",
+    "target_service": "HTTP",
+    "event_count": 11,
+    "time_window": "24m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007",
+      "log_id_008"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_eed83b90",
+    "timestamp": "2025-08-09T08:33:16.143689Z",
+    "activity_type": "brute_force_attack",
+    "severity": "high",
+    "confidence": 0.76,
+    "description": "Multiple failed login attempts detected from external source",
+    "source_ip": "203.0.113.45",
+    "target_ip": "192.168.1.20",
+    "target_service": "HTTP",
+    "event_count": 12,
+    "time_window": "20m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007",
+      "log_id_008",
+      "log_id_009"
+    ],
+    "indicators": {
+      "failed_attempts": 41,
+      "unique_usernames": 19,
+      "time_span_seconds": 1326
+    },
+    "mitigation_suggestions": [
+      "Block source IP",
+      "Enable account lockout",
+      "Implement rate limiting"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_ff37150d",
+    "timestamp": "2025-08-08T20:53:48.878603Z",
+    "activity_type": "port_scan",
+    "severity": "high",
+    "confidence": 0.92,
+    "description": "Systematic scanning of multiple ports detected",
+    "source_ip": "198.51.100.123",
+    "target_ip": "192.168.1.10",
+    "target_service": "SMTP",
+    "event_count": 26,
+    "time_window": "5m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005"
+    ],
+    "indicators": {
+      "ports_scanned": 899,
+      "scan_rate": "43 ports/sec",
+      "target_hosts": 10
+    },
+    "mitigation_suggestions": [
+      "Block scanning IP",
+      "Enable port scan detection",
+      "Review firewall rules"
+    ],
+    "status": "investigating",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_206715d3",
+    "timestamp": "2025-08-09T03:56:46.711490Z",
+    "activity_type": "privilege_escalation",
+    "severity": "medium",
+    "confidence": 0.92,
+    "description": "Attempt to gain elevated system privileges",
+    "source_ip": "192.0.2.150",
+    "target_ip": "172.16.0.10",
+    "target_service": "FTP",
+    "event_count": 39,
+    "time_window": "1m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007",
+      "log_id_008",
+      "log_id_009"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "resolved",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_f5ddb4a1",
+    "timestamp": "2025-08-08T11:38:37.238526Z",
+    "activity_type": "malware_detection",
+    "severity": "high",
+    "confidence": 0.84,
+    "description": "Malicious software activity detected",
+    "source_ip": "198.51.100.123",
+    "target_ip": "192.168.1.30",
+    "target_service": "HTTPS",
+    "event_count": 20,
+    "time_window": "27m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "investigating",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_767ee616",
+    "timestamp": "2025-08-08T16:46:37.909162Z",
+    "activity_type": "brute_force_attack",
+    "severity": "critical",
+    "confidence": 0.76,
+    "description": "Multiple failed login attempts detected from external source",
+    "source_ip": "192.0.2.88",
+    "target_ip": "172.16.0.10",
+    "target_service": "SSH",
+    "event_count": 33,
+    "time_window": "25m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007",
+      "log_id_008",
+      "log_id_009"
+    ],
+    "indicators": {
+      "failed_attempts": 55,
+      "unique_usernames": 19,
+      "time_span_seconds": 3302
+    },
+    "mitigation_suggestions": [
+      "Block source IP",
+      "Enable account lockout",
+      "Implement rate limiting"
+    ],
+    "status": "resolved",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_e423692b",
+    "timestamp": "2025-08-08T16:32:43.515808Z",
+    "activity_type": "malware_detection",
+    "severity": "critical",
+    "confidence": 0.71,
+    "description": "Malicious software activity detected",
+    "source_ip": "203.0.113.200",
+    "target_ip": "192.168.1.30",
+    "target_service": "FTP",
+    "event_count": 27,
+    "time_window": "26m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_e96584d2",
+    "timestamp": "2025-08-09T07:04:10.197069Z",
+    "activity_type": "malware_detection",
+    "severity": "medium",
+    "confidence": 0.75,
+    "description": "Malicious software activity detected",
+    "source_ip": "198.51.100.50",
+    "target_ip": "192.168.1.20",
+    "target_service": "SMTP",
+    "event_count": 32,
+    "time_window": "13m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "investigating",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_b597c085",
+    "timestamp": "2025-08-08T09:17:36.241283Z",
+    "activity_type": "ddos_attack",
+    "severity": "high",
+    "confidence": 0.74,
+    "description": "Distributed denial of service attack in progress",
+    "source_ip": "198.51.100.50",
+    "target_ip": "192.168.1.30",
+    "target_service": "SMTP",
+    "event_count": 17,
+    "time_window": "25m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007",
+      "log_id_008"
+    ],
+    "indicators": {
+      "request_rate": "9637 req/sec",
+      "source_ips": 531,
+      "bandwidth_consumed": "916 Mbps"
+    },
+    "mitigation_suggestions": [
+      "Enable DDoS protection",
+      "Contact ISP for upstream filtering",
+      "Scale infrastructure"
+    ],
+    "status": "investigating",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_ce0cfd69",
+    "timestamp": "2025-08-08T09:44:54.015966Z",
+    "activity_type": "privilege_escalation",
+    "severity": "critical",
+    "confidence": 0.75,
+    "description": "Attempt to gain elevated system privileges",
+    "source_ip": "198.51.100.123",
+    "target_ip": "10.0.0.50",
+    "target_service": "HTTP",
+    "event_count": 36,
+    "time_window": "26m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "investigating",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_a8ed093f",
+    "timestamp": "2025-08-09T07:47:58.064259Z",
+    "activity_type": "data_exfiltration",
+    "severity": "critical",
+    "confidence": 0.79,
+    "description": "Unusual data transfer patterns suggesting data theft",
+    "source_ip": "198.51.100.123",
+    "target_ip": "192.168.1.20",
+    "target_service": "SMTP",
+    "event_count": 8,
+    "time_window": "6m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "resolved",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_cbfea7d0",
+    "timestamp": "2025-08-08T19:15:27.949820Z",
+    "activity_type": "malware_detection",
+    "severity": "critical",
+    "confidence": 0.8,
+    "description": "Malicious software activity detected",
+    "source_ip": "198.51.100.50",
+    "target_ip": "192.168.1.10",
+    "target_service": "HTTPS",
+    "event_count": 9,
+    "time_window": "6m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_1a095af8",
+    "timestamp": "2025-08-09T03:42:25.557326Z",
+    "activity_type": "port_scan",
+    "severity": "critical",
+    "confidence": 0.92,
+    "description": "Systematic scanning of multiple ports detected",
+    "source_ip": "192.0.2.88",
+    "target_ip": "10.0.0.100",
+    "target_service": "HTTPS",
+    "event_count": 17,
+    "time_window": "25m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007",
+      "log_id_008"
+    ],
+    "indicators": {
+      "ports_scanned": 998,
+      "scan_rate": "50 ports/sec",
+      "target_hosts": 10
+    },
+    "mitigation_suggestions": [
+      "Block scanning IP",
+      "Enable port scan detection",
+      "Review firewall rules"
+    ],
+    "status": "resolved",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_62038955",
+    "timestamp": "2025-08-08T10:14:16.740374Z",
+    "activity_type": "privilege_escalation",
+    "severity": "critical",
+    "confidence": 0.85,
+    "description": "Attempt to gain elevated system privileges",
+    "source_ip": "192.0.2.88",
+    "target_ip": "172.16.0.20",
+    "target_service": "SMTP",
+    "event_count": 37,
+    "time_window": "4m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_fe10501d",
+    "timestamp": "2025-08-08T17:23:06.927649Z",
+    "activity_type": "port_scan",
+    "severity": "high",
+    "confidence": 0.8,
+    "description": "Systematic scanning of multiple ports detected",
+    "source_ip": "203.0.113.45",
+    "target_ip": "10.0.0.100",
+    "target_service": "SSH",
+    "event_count": 39,
+    "time_window": "2m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005"
+    ],
+    "indicators": {
+      "ports_scanned": 70,
+      "scan_rate": "47 ports/sec",
+      "target_hosts": 8
+    },
+    "mitigation_suggestions": [
+      "Block scanning IP",
+      "Enable port scan detection",
+      "Review firewall rules"
+    ],
+    "status": "investigating",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_5b7ceb6b",
+    "timestamp": "2025-08-08T09:53:06.684660Z",
+    "activity_type": "brute_force_attack",
+    "severity": "high",
+    "confidence": 0.77,
+    "description": "Multiple failed login attempts detected from external source",
+    "source_ip": "203.0.113.200",
+    "target_ip": "10.0.0.100",
+    "target_service": "SMTP",
+    "event_count": 29,
+    "time_window": "29m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007",
+      "log_id_008"
+    ],
+    "indicators": {
+      "failed_attempts": 45,
+      "unique_usernames": 17,
+      "time_span_seconds": 1478
+    },
+    "mitigation_suggestions": [
+      "Block source IP",
+      "Enable account lockout",
+      "Implement rate limiting"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_38c34f24",
+    "timestamp": "2025-08-08T17:54:54.258643Z",
+    "activity_type": "privilege_escalation",
+    "severity": "medium",
+    "confidence": 0.74,
+    "description": "Attempt to gain elevated system privileges",
+    "source_ip": "192.0.2.88",
+    "target_ip": "192.168.1.30",
+    "target_service": "SMTP",
+    "event_count": 9,
+    "time_window": "12m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_8f8b1338",
+    "timestamp": "2025-08-08T09:01:15.388979Z",
+    "activity_type": "brute_force_attack",
+    "severity": "medium",
+    "confidence": 0.94,
+    "description": "Multiple failed login attempts detected from external source",
+    "source_ip": "198.51.100.50",
+    "target_ip": "172.16.0.10",
+    "target_service": "SSH",
+    "event_count": 30,
+    "time_window": "30m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004"
+    ],
+    "indicators": {
+      "failed_attempts": 29,
+      "unique_usernames": 14,
+      "time_span_seconds": 1618
+    },
+    "mitigation_suggestions": [
+      "Block source IP",
+      "Enable account lockout",
+      "Implement rate limiting"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_ddcf0b9b",
+    "timestamp": "2025-08-09T05:48:27.542794Z",
+    "activity_type": "lateral_movement",
+    "severity": "critical",
+    "confidence": 0.79,
+    "description": "Suspicious movement between network segments",
+    "source_ip": "198.51.100.123",
+    "target_ip": "10.0.0.50",
+    "target_service": "SSH",
+    "event_count": 18,
+    "time_window": "14m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006",
+      "log_id_007"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "active",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_ead9298b",
+    "timestamp": "2025-08-08T14:04:19.521136Z",
+    "activity_type": "data_exfiltration",
+    "severity": "high",
+    "confidence": 0.94,
+    "description": "Unusual data transfer patterns suggesting data theft",
+    "source_ip": "192.0.2.88",
+    "target_ip": "192.168.1.20",
+    "target_service": "FTP",
+    "event_count": 11,
+    "time_window": "11m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "resolved",
+    "analyst_notes": "",
+    "false_positive": false
+  },
+  {
+    "id": "susp_activity_09511d02",
+    "timestamp": "2025-08-09T03:05:47.397828Z",
+    "activity_type": "malware_detection",
+    "severity": "medium",
+    "confidence": 0.88,
+    "description": "Malicious software activity detected",
+    "source_ip": "203.0.113.45",
+    "target_ip": "172.16.0.20",
+    "target_service": "HTTP",
+    "event_count": 39,
+    "time_window": "2m",
+    "related_logs": [
+      "log_id_000",
+      "log_id_001",
+      "log_id_002",
+      "log_id_003",
+      "log_id_004",
+      "log_id_005",
+      "log_id_006"
+    ],
+    "indicators": {
+      "unknown_indicator": "N/A"
+    },
+    "mitigation_suggestions": [
+      "Investigate further",
+      "Monitor closely"
+    ],
+    "status": "resolved",
+    "analyst_notes": "",
+    "false_positive": false
+  }
+]
